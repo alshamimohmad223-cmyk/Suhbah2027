@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صُحبَةُ رُسُلِ الخَير | الخطة التربوية والتعليمية السنوية 2027</title>
+  <meta name="description" content="المنصة الرقمية الرسمية لمشروع صُحبَةُ رُسُلِ الخَير — الخطة التربوية والتعليمية السنوية لعام 2027. عِلمٌ يَهدي، وخُلُقٌ يَبني، وخَيرٌ يَبقى." />
+  <meta name="theme-color" content="#051714" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:site_name" content="صُحبَةُ رُسُلِ الخَير" />
+  <meta property="og:title" content="صُحبَةُ رُسُلِ الخَير — الخطة السنوية 2027" />
+  <meta property="og:description" content="عِلمٌ يَهدي، وخُلُقٌ يَبني، وخَيرٌ يَبقى — المنصة الرقمية للمشروع التربوي والتعليمي لعام 2027." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"IBM Plex Sans Arabic"', 'system-ui', 'sans-serif'],
+            serif: ['"Amiri"', 'Georgia', 'serif'],
+            brand: ['"Cairo"', '"IBM Plex Sans Arabic"', 'sans-serif'],
+          },
+          colors: {
+            emeraldDeep: '#051714',
+            emeraldRoyal: '#0A2923',
+            emeraldMid: '#0F6B60',
+            emeraldBright: '#16A394',
+            gold: '#C8A24A',
+            goldLight: '#E9D18B',
+            ivory: '#F5F2EA',
+            muted: '#A7BCB7',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-deep: #051714;
+      --emerald-mid: #0F6B60;
+      --emerald-bright: #16A394;
+      --gold: #C8A24A;
+      --gold-light: #E9D18B;
+      --ivory: #F5F2EA;
+      --muted: #A7BCB7;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+      background-color: var(--bg-deep);
+      color: var(--ivory);
+      font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--ivory);
+      overflow-x: hidden;
+      min-height: 100vh;
+      line-height: 1.85;
+      margin: 0;
+    }
+
+    .font-editorial {
+      font-family: 'Amiri', Georgia, serif;
+      line-height: 1.45;
+    }
+
+    /* Fixed Deep Emerald & Gold Ambient Background */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background:
+        radial-gradient(circle at 82% 12%, rgba(22, 163, 148, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 16% 80%, rgba(200, 162, 74, 0.11) 0%, transparent 45%),
+        linear-gradient(180deg, #041310 0%, #07201B 50%, #041310 100%);
+      pointer-events: none;
+    }
+
+    /* Fixed 3D SOHBA Watermark Visible Behind All Transparent Glass Cards */
+    .sohba-3d-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      user-select: none;
+      perspective: 1100px;
+      overflow: hidden;
+    }
+
+    .sohba-3d-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transform: rotateX(14deg) rotateY(-8deg);
+      animation: float3D 11s ease-in-out infinite;
+      opacity: 0.24;
+    }
+
+    @keyframes float3D {
+      0%, 100% { transform: rotateX(14deg) rotateY(-8deg) translateY(0px); }
+      50% { transform: rotateX(18deg) rotateY(8deg) translateY(-10px); }
+    }
+
+    .sohba-3d-word {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 800;
+      font-size: clamp(4.2rem, 15vw, 11.5rem);
+      letter-spacing: 0.16em;
+      line-height: 1;
+      color: #E9D18B;
+      text-shadow:
+        0 1px 0 #C8A24A,
+        0 2px 0 #B38E3A,
+        0 3px 0 #9E7B2D,
+        0 4px 0 #8A6922,
+        0 5px 0 #755819,
+        0 6px 0 #5E4511,
+        0 7px 0 #47330A,
+        0 14px 28px rgba(0, 0, 0, 0.72),
+        0 0 42px rgba(22, 163, 148, 0.32);
+    }
+
+    /* Transparent Glassmorphism Surfaces so 3D SOHBA Shines Through */
+    .glass-card {
+      background: rgba(7, 30, 25, 0.44);
+      border: 1px solid rgba(200, 162, 74, 0.22);
+      backdrop-filter: blur(7px);
+      -webkit-backdrop-filter: blur(7px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.22);
+    }
+
+    .glass-subtle {
+      background: rgba(5, 23, 20, 0.36);
+      border: 1px solid rgba(245, 242, 234, 0.11);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+    }
+
+    .site-header {
+      background: rgba(5, 23, 20, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(200, 162, 74, 0.22);
+    }
+
+    #readingProgress {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 2.5px;
+      width: 0%;
+      z-index: 90;
+      background: linear-gradient(90deg, #16A394, #C8A24A, #E9D18B);
+      transition: width 0.08s linear;
+    }
+
+    .editorial-row {
+      border-top: 1px solid rgba(245, 242, 234, 0.11);
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+    .editorial-row:first-child { border-top: none; }
+    .editorial-row:hover {
+      background-color: rgba(15, 107, 96, 0.18);
+      border-top-color: rgba(200, 162, 74, 0.45);
+    }
+
+    .filter-pill {
+      border: 1px solid rgba(200, 162, 74, 0.28);
+      background-color: rgba(7, 30, 25, 0.48);
+      color: var(--muted);
+      transition: all 0.2s ease;
+    }
+    .filter-pill:hover {
+      border-color: var(--gold-light);
+      color: var(--ivory);
+    }
+    .filter-pill.active {
+      background: linear-gradient(135deg, rgba(15, 107, 96, 0.88), rgba(10, 41, 35, 0.95));
+      border-color: var(--gold-light);
+      color: var(--gold-light);
+    }
+
+    .month-btn {
+      border: 1px solid rgba(245, 242, 234, 0.12);
+      background-color: rgba(7, 30, 25, 0.45);
+      color: var(--muted);
+      transition: all 0.2s ease;
+    }
+    .month-btn:hover {
+      border-color: rgba(200, 162, 74, 0.55);
+      color: var(--ivory);
+    }
+    .month-btn.has-match {
+      border-right: 3px solid var(--gold-light);
+    }
+    .month-btn.active {
+      background: rgba(15, 107, 96, 0.42);
+      border-color: var(--gold-light);
+      color: var(--gold-light);
+    }
+
+    /* 3D Signature at Footer */
+    .signature-3d-wrap {
+      perspective: 900px;
+      display: inline-block;
+    }
+    .signature-3d {
+      display: inline-block;
+      transform: rotateX(10deg);
+      font-family: 'Amiri', Georgia, serif;
+      font-weight: 700;
+      color: #E9D18B;
+      text-shadow:
+        0 1px 0 #C8A24A,
+        0 2px 0 #A88230,
+        0 3px 0 #8A6820,
+        0 4px 0 #6B4F14,
+        0 10px 22px rgba(0, 0, 0, 0.65),
+        0 0 24px rgba(200, 162, 74, 0.28);
+    }
+
+    .reveal-ready .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-ready .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    #executiveOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(4, 19, 16, 0.97);
+      color: #F5F2EA;
+      display: none;
+      flex-direction: column;
+    }
+    #executiveOverlay.active { display: flex; }
+    .exec-slide { display: none; }
+    .exec-slide.active {
+      display: flex;
+      animation: slideFade 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes slideFade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #041310; }
+    ::-webkit-scrollbar-thumb { background: rgba(200, 162, 74, 0.45); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(233, 209, 139, 0.75); }
+  </style>
+</head>
+<body class="selection:bg-goldLight selection:text-emeraldDeep">
+
+  <div id="readingProgress" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- Fixed 3D SOHBA Logo & Wordmark Backdrop -->
+  <div class="sohba-3d-backdrop" aria-hidden="true">
+    <div class="sohba-3d-stage">
+      <div id="bg3dLogoMount" class="w-40 h-40 sm:w-56 sm:h-56 mb-2 drop-shadow-[0_18px_30px_rgba(0,0,0,0.65)]"></div>
+      <div class="sohba-3d-word" dir="ltr">SOHBA</div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header fixed top-0 inset-x-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-4">
+
+        <a href="#hero" class="flex items-center gap-3 focus:outline-none group">
+          <div id="navLogoMount" class="w-10 h-10 sm:w-11 sm:h-11 shrink-0"></div>
+          <div class="flex flex-col leading-tight">
+            <span class="font-editorial font-bold text-lg sm:text-xl text-ivory group-hover:text-goldLight transition-colors">صُحبَةُ رُسُلِ الخَير</span>
+            <span class="text-[11px] text-goldLight/80 hidden sm:block">المنصة الرقمية • الخطة السنوية 2027</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6 text-[13px] font-medium text-muted" aria-label="التنقل الرئيسي">
+          <a href="#vision" class="hover:text-goldLight transition-colors">الرؤية والأهداف</a>
+          <a href="#annual-plan" class="hover:text-goldLight transition-colors">الخطة السنوية</a>
+          <a href="#tracks" class="hover:text-goldLight transition-colors">المسارات الثمانية</a>
+          <a href="#evaluation" class="hover:text-goldLight transition-colors">التقييم</a>
+          <a href="#outcomes" class="hover:text-goldLight transition-colors">الثمار والختام</a>
+          <a href="#identity-meaning" class="hover:text-goldLight transition-colors">معنى الشعار</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <button
+            id="openExecBtn"
+            type="button"
+            class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-md text-xs sm:text-sm font-semibold text-emeraldDeep bg-goldLight hover:bg-gold transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0-1 3m8.5-3 1 3" />
+            </svg>
+            <span class="hidden sm:inline">العرض التنفيذي</span>
+            <span class="sm:hidden">عرض</span>
+          </button>
+
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+            class="lg:hidden p-2 rounded-md border border-gold/40 text-goldLight hover:border-goldLight transition-colors cursor-pointer"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="hidden lg:hidden border-t border-gold/20 bg-emeraldDeep/95 px-4 py-4">
+      <nav class="grid grid-cols-2 gap-2 text-sm">
+        <a href="#hero" class="mobile-link px-3 py-2.5 rounded-md bg-emeraldRoyal/80 text-ivory hover:text-goldLight">الرئيسية</a>
+        <a href="#vision" class="mobile-link px-3 py-2.5 rounded-md bg-emeraldRoyal/80 text-ivory hover:text-goldLight">الرؤية والأهداف</a>
+        <a href="#annual-plan" class="mobile-link px-3 py-2.5 rounded-md bg-emeraldRoyal/80 text-ivory hover:text-goldLight">الخطة السنوية 2027</a>
+        <a href="#tracks" class="mobile-link px-3 py-2.5 rounded-md bg-emeraldRoyal/80 text-ivory hover:text-goldLight">المسارات الثمانية</a>
+        <a href="#track-parents" class="mobile-link px-3 py-2.5 rounded-md bg-emeraldRoyal/80 text-ivory hover:text-goldLight">الشراكة مع الأهالي</a>
+        <a href="#evaluation" class="mobile-link px-3 py-2.5 rounded-md bg-emeraldRoyal/80 text-ivory hover:text-goldLight">الاختبارات والتقييم</a>
+        <a href="#outcomes" class="mobile-link px-3 py-2.5 rounded-md bg-emeraldRoyal/80 text-ivory hover:text-goldLight">الثمار والختام</a>
+        <a href="#identity-meaning" class="mobile-link px-3 py-2.5 rounded-md bg-emeraldRoyal/80 text-ivory hover:text-goldLight">معنى الشعار</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pt-16 sm:pt-20 relative z-10">
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="py-16 sm:py-24 lg:py-28 px-4 sm:px-6 lg:px-8 border-b border-gold/20">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-3 text-xs sm:text-sm font-medium text-goldLight tracking-wide">
+              <span class="w-8 h-px bg-goldLight/70"></span>
+              <span>المنصة الرقمية للمشروع التربوي والتعليمي • 2027</span>
+            </div>
+
+            <h1 class="font-editorial font-bold text-4xl sm:text-5xl lg:text-6xl text-ivory leading-[1.3]">
+              صُحبَةُ رُسُلِ الخَير
+            </h1>
+
+            <p class="font-editorial text-2xl sm:text-3xl lg:text-[34px] text-goldLight leading-relaxed">
+              عِلمٌ يَهدي، وخُلُقٌ يَبني، وخَيرٌ يَبقى
+            </p>
+
+            <p class="text-sm sm:text-base lg:text-lg text-ivory/85 max-w-2xl leading-[1.9]">
+              رؤية تربوية وتعليمية متكاملة لعام <strong class="text-goldLight font-semibold">2027</strong> تهدف إلى بناء شخصية متوازنة تجمع بين إتقان القرآن الكريم، وطلاقة اللغة العربية، والفقه العملي، والأخلاق والتزكية، والوعي والحديث، والهوية والوعي، ومهارات الخطابة والإلقاء، بالشراكة المستمرة مع الأهالي.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3.5 pt-3">
+              <a href="#annual-plan" class="px-6 py-3 rounded-md font-semibold text-sm sm:text-base bg-goldLight hover:bg-gold text-emeraldDeep transition-colors">
+                استكشف الخطة السنوية
+              </a>
+              <a href="#tracks" class="px-6 py-3 rounded-md font-semibold text-sm sm:text-base border border-gold/45 text-goldLight hover:bg-gold/10 transition-colors">
+                تصفح المسارات الثمانية
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col items-center lg:items-end reveal">
+            <div class="w-full max-w-sm rounded-2xl glass-card p-8 sm:p-10 flex flex-col items-center text-center">
+              <div id="heroLogoMount" class="w-48 h-48 sm:w-56 sm:h-56 mb-4"></div>
+              <div class="w-14 h-px bg-gold/60 mb-3"></div>
+              <p class="font-brand font-bold text-base tracking-[0.2em] text-goldLight" dir="ltr">SOHBA • 2027</p>
+              <p class="text-xs text-muted mt-1.5 leading-relaxed">
+                عِلمٌ يَهدي، وخُلُقٌ يَبني، وخَيرٌ يَبقى
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-16 pt-8 border-t border-gold/20 grid grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+          <div class="glass-subtle rounded-xl p-4">
+            <span class="block text-xs text-muted mb-1">نطاق الخطة الزمنية</span>
+            <span class="font-editorial font-bold text-xl text-ivory">يناير — سبتمبر 2027</span>
+          </div>
+          <div class="glass-subtle rounded-xl p-4">
+            <span class="block text-xs text-muted mb-1">المسارات التربوية</span>
+            <span class="font-editorial font-bold text-xl text-goldLight">٨ مسارات تعليمية</span>
+          </div>
+          <div class="glass-subtle rounded-xl p-4">
+            <span class="block text-xs text-muted mb-1">الثمار المستهدفة</span>
+            <span class="font-editorial font-bold text-xl text-ivory">٧ مخرجات عملية</span>
+          </div>
+          <div class="glass-subtle rounded-xl p-4">
+            <span class="block text-xs text-muted mb-1">موعد حفل الختام المعتمد</span>
+            <span class="font-editorial font-bold text-xl text-goldLight">1 سبتمبر 2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. VISION & GOALS -->
+    <section id="vision" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-b border-gold/20">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <div>
+              <span class="text-xs font-semibold tracking-wider text-goldLight">01 — الرؤية والرسالة</span>
+              <h2 class="font-editorial font-bold text-3xl sm:text-4xl text-ivory mt-1">منطلقات المشروع</h2>
+            </div>
+
+            <div class="glass-card rounded-xl p-6 sm:p-8 space-y-6 border-r-4 border-r-gold">
+              <div>
+                <h3 class="font-editorial font-bold text-xl text-goldLight mb-2">الرؤية</h3>
+                <p class="text-sm sm:text-base text-ivory/85 leading-[1.9]">
+                  بناء شخصية معتزة بدينها وهويتها، متوازنة في التعامل مع مجتمعها بوعي ولين وحكمة، ومؤهلة علمياً وخلقياً وخطابياً.
+                </p>
+              </div>
+              <div class="h-px bg-gold/20"></div>
+              <div>
+                <h3 class="font-editorial font-bold text-xl text-emeraldBright mb-2">الرسالة</h3>
+                <p class="text-sm sm:text-base text-ivory/85 leading-[1.9]">
+                  تقديم منهج تربوي وتعليمي متدرج يجسّد شعار <strong class="text-goldLight font-semibold">«عِلمٌ يَهدي، وخُلُقٌ يَبني، وخَيرٌ يَبقى»</strong> عبر الجمع بين القرآن الكريم واللغة العربية والفقه العملي والتزكية والخطابة والشراكة الأسرية.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 reveal">
+            <div class="mb-6">
+              <span class="text-xs font-semibold tracking-wider text-goldLight">02 — الأهداف التربوية والتعليمية</span>
+              <h2 class="font-editorial font-bold text-3xl sm:text-4xl text-ivory mt-1">الغايات المعتمدة لعام 2027</h2>
+            </div>
+
+            <div class="glass-card divide-y divide-ivory/10 px-5 sm:px-6 rounded-xl">
+              <div class="py-4 flex items-baseline gap-4">
+                <span class="font-editorial font-bold text-base text-goldLight shrink-0">٠١</span>
+                <p class="text-sm sm:text-base text-ivory/90">الوصول إلى حفظ متقن يتراوح بين جزأين وثلاثة أجزاء، بحسب مستوى الطالب وقدرته، مع التلاوة الصحيحة وضبط مخارج الحروف.</p>
+              </div>
+              <div class="py-4 flex items-baseline gap-4">
+                <span class="font-editorial font-bold text-base text-goldLight shrink-0">٠٢</span>
+                <p class="text-sm sm:text-base text-ivory/90">الانتقال في اللغة العربية من التهجئة والحركات والمدود إلى القراءة الجهرية السليمة والكتابة والإملاء الصحيح وفهم النصوص والتعبير عنها.</p>
+              </div>
+              <div class="py-4 flex items-baseline gap-4">
+                <span class="font-editorial font-bold text-base text-goldLight shrink-0">٠٣</span>
+                <p class="text-sm sm:text-base text-ivory/90">إتقان الوضوء والطهارة وصفة الصلاة عملياً، وفهم أحكام الصيام وفضائله، وإتمام كتابي «زاد الشباب» و«الأربعون في الصيام» بنجاح.</p>
+              </div>
+              <div class="py-4 flex items-baseline gap-4">
+                <span class="font-editorial font-bold text-base text-goldLight shrink-0">٠٤</span>
+                <p class="text-sm sm:text-base text-ivory/90">تحويل الدروس الأخلاقية إلى سلوك يومي ملموس في البيت والمدرسة عبر نموذج «اليوم الرباني».</p>
+              </div>
+              <div class="py-4 flex items-baseline gap-4">
+                <span class="font-editorial font-bold text-base text-goldLight shrink-0">٠٥</span>
+                <p class="text-sm sm:text-base text-ivory/90">كسر حاجز الخجل وتأهيل الطلاب للوقوف أمام الجمهور وإلقاء كلمة أو خطبة جمعة مصغرة بالفصحى بثقة واتزان.</p>
+              </div>
+              <div class="py-4 flex items-baseline gap-4">
+                <span class="font-editorial font-bold text-base text-goldLight shrink-0">٠٦</span>
+                <p class="text-sm sm:text-base text-ivory/90">ترسيخ الوعي والهوية والقدوة واللين والتوازن مع المجتمع، وتأسيس المتابعة المنزلية المستمرة مع أولياء الأمور طوال العام.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ANNUAL PLAN -->
+    <section id="annual-plan" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-b border-gold/20">
+      <div class="max-w-7xl mx-auto">
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal">
+          <div>
+            <span class="text-xs font-semibold tracking-wider text-goldLight">03 — الخطة السنوية والرحلة الشهرية</span>
+            <h2 class="font-editorial font-bold text-3xl sm:text-4xl text-ivory mt-1">الخارطة الزمنية لعام 2027</h2>
+          </div>
+          <p class="text-sm text-muted max-w-xl">
+            اختر أحد المسارات الثمانية لتصفية امتداده عبر الأشهر، أو اضغط على أي شهر لاستعراض ملفه الكامل دون اختصار.
+          </p>
+        </div>
+
+        <div id="trackFilters" class="flex flex-wrap gap-2 mb-8 reveal" role="tablist" aria-label="تصفية الخطة حسب المسار">
+          <button type="button" role="tab" aria-selected="true" data-track="all" class="filter-pill active px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium cursor-pointer">الكل (٨ مسارات)</button>
+          <button type="button" role="tab" aria-selected="false" data-track="quran" class="filter-pill px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium cursor-pointer">القرآن الكريم</button>
+          <button type="button" role="tab" aria-selected="false" data-track="arabic" class="filter-pill px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium cursor-pointer">اللغة العربية</button>
+          <button type="button" role="tab" aria-selected="false" data-track="fiqh" class="filter-pill px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium cursor-pointer">الفقه والعبادة</button>
+          <button type="button" role="tab" aria-selected="false" data-track="ethics" class="filter-pill px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium cursor-pointer">الأخلاق والتزكية</button>
+          <button type="button" role="tab" aria-selected="false" data-track="awareness" class="filter-pill px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium cursor-pointer">الوعي والحديث</button>
+          <button type="button" role="tab" aria-selected="false" data-track="identity" class="filter-pill px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium cursor-pointer">الهوية والوعي</button>
+          <button type="button" role="tab" aria-selected="false" data-track="rhetoric" class="filter-pill px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium cursor-pointer">الخطابة والإلقاء</button>
+          <button type="button" role="tab" aria-selected="false" data-track="parents" class="filter-pill px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium cursor-pointer">الشراكة مع الأهالي</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal">
+          <div id="monthRail" class="lg:col-span-4 flex lg:flex-col gap-2 overflow-x-auto lg:overflow-visible pb-2 lg:pb-0" aria-label="الأشهر من يناير حتى سبتمبر 2027"></div>
+          <div id="monthDetailPanel" class="lg:col-span-8 glass-card rounded-xl p-6 sm:p-8 border-t-4 border-t-gold"></div>
+        </div>
+
+        <div class="mt-14 reveal">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="font-editorial font-bold text-2xl text-goldLight">النظرة الشاملة للأشهر (يناير — سبتمبر 2027)</h3>
+            <span id="filterCountLabel" class="text-xs font-medium text-goldLight glass-subtle px-3 py-1 rounded-full"></span>
+          </div>
+          <div id="monthsEditorialList" class="glass-card rounded-xl overflow-hidden"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. EIGHT TRACKS -->
+    <section id="tracks" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-b border-gold/20">
+      <div class="max-w-7xl mx-auto space-y-20">
+
+        <div class="max-w-2xl reveal">
+          <span class="text-xs font-semibold tracking-wider text-goldLight">04 — المسارات التعليمية الثمانية</span>
+          <h2 class="font-editorial font-bold text-3xl sm:text-4xl text-ivory mt-1">بناء منهجي متكامل عبر ثمانية مسارات</h2>
+          <p class="text-sm sm:text-base text-muted mt-2">
+            صُمم كل مسار بتدرج عملي واضح يربط بين التأسيس العلمي والتطبيق السلوكي والشراكة الأسرية خلال عام 2027.
+          </p>
+        </div>
+
+        <!-- Track 1 -->
+        <div id="track-quran" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pt-8 border-t border-ivory/10 reveal">
+          <div class="lg:col-span-4 space-y-3">
+            <span class="text-xs font-semibold text-goldLight">المسار الأول (١ / ٨)</span>
+            <h3 class="font-editorial font-bold text-2xl sm:text-3xl text-ivory">القرآن الكريم</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              الحفظ والمراجعة والتلاوة الصحيحة وضبط مخارج الحروف، بهدف الوصول إلى حفظ متقن يتراوح بين <strong class="text-goldLight font-semibold">جزأين وثلاثة أجزاء</strong> بحسب مستوى الطالب وقدرته.
+            </p>
+            <div class="inline-block text-[11px] font-semibold px-3 py-1 rounded bg-emeraldMid/35 text-goldLight border border-gold/35">
+              هدف مخطط لعام 2027
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 glass-card rounded-xl p-6 sm:p-7">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="text-xs font-semibold text-goldLight">محطات مسار القرآن الكريم المخططة:</span>
+              <span class="text-xs text-muted">اختر المحطة لاستعراض تفاصيلها</span>
+            </div>
+            <div id="quranStages" class="grid grid-cols-2 sm:grid-cols-5 gap-2 mb-5">
+              <button type="button" data-q="0" class="filter-pill active py-2 px-2.5 rounded-md text-xs font-medium cursor-pointer">١. التأسيس</button>
+              <button type="button" data-q="1" class="filter-pill py-2 px-2.5 rounded-md text-xs font-medium cursor-pointer">٢. رمضان</button>
+              <button type="button" data-q="2" class="filter-pill py-2 px-2.5 rounded-md text-xs font-medium cursor-pointer">٣. الجزء الأول</button>
+              <button type="button" data-q="3" class="filter-pill py-2 px-2.5 rounded-md text-xs font-medium cursor-pointer">٤. الجزء الثاني</button>
+              <button type="button" data-q="4" class="filter-pill py-2 px-2.5 rounded-md text-xs font-medium cursor-pointer col-span-2 sm:col-span-1">٥. الختام</button>
+            </div>
+            <div class="w-full h-1.5 bg-emeraldDeep/80 rounded-full overflow-hidden mb-4">
+              <div id="quranProgressLine" class="h-full bg-gradient-to-l from-goldLight to-emeraldBright transition-all duration-300" style="width: 20%;"></div>
+            </div>
+            <p id="quranStageDesc" class="text-sm sm:text-base text-ivory/90 leading-relaxed"></p>
+          </div>
+        </div>
+
+        <!-- Track 2 -->
+        <div id="track-arabic" class="pt-8 border-t border-ivory/10 reveal">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="text-xs font-semibold text-goldLight">المسار الثاني (٢ / ٨)</span>
+              <h3 class="font-editorial font-bold text-2xl sm:text-3xl text-ivory mt-1">اللغة العربية: من التأسيس إلى الطلاقة</h3>
+            </div>
+            <p class="text-sm text-muted max-w-md">القراءة والإملاء والكتابة والتعبير وفهم النصوص عبر ثماني مراحل متتابعة.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 glass-card rounded-xl overflow-hidden">
+            <div class="p-5 border-b border-l border-ivory/10"><span class="text-xs font-semibold text-goldLight">٠١ • يناير</span><h4 class="font-editorial font-bold text-lg text-ivory mt-1">الحركات والمدود</h4><p class="text-xs sm:text-sm text-muted mt-1.5">تثبيت الحركات والمدود (أ، و، ي) بإملاء كلمات وجمل قصيرة.</p></div>
+            <div class="p-5 border-b border-l border-ivory/10"><span class="text-xs font-semibold text-goldLight">٠٢ • فبراير</span><h4 class="font-editorial font-bold text-lg text-ivory mt-1">التنوين والسكون والشدة</h4><p class="text-xs sm:text-sm text-muted mt-1.5">إملاء وكتابة الكلمات ذات التنوين والسكون والشدة.</p></div>
+            <div class="p-5 border-b border-l border-ivory/10"><span class="text-xs font-semibold text-goldLight">٠٣ • مارس</span><h4 class="font-editorial font-bold text-lg text-ivory mt-1">اللام الشمسية والقمرية</h4><p class="text-xs sm:text-sm text-muted mt-1.5">التفريق إملائياً بين اللام الشمسية والقمرية.</p></div>
+            <div class="p-5 border-b border-l border-ivory/10"><span class="text-xs font-semibold text-goldLight">٠٤ • مارس</span><h4 class="font-editorial font-bold text-lg text-ivory mt-1">التاء المربوطة والمفتوحة</h4><p class="text-xs sm:text-sm text-muted mt-1.5">ضبط التفريق الإملائي بين التاء المربوطة والمفتوحة.</p></div>
+            <div class="p-5 border-b border-l border-ivory/10"><span class="text-xs font-semibold text-emeraldBright">٠٥ • أبريل</span><h4 class="font-editorial font-bold text-lg text-ivory mt-1">الهمزات وعلامات الترقيم</h4><p class="text-xs sm:text-sm text-muted mt-1.5">إملاء فقرات قصيرة مع الهمزات الأساسية وعلامات الترقيم.</p></div>
+            <div class="p-5 border-b border-l border-ivory/10"><span class="text-xs font-semibold text-emeraldBright">٠٦ • مايو</span><h4 class="font-editorial font-bold text-lg text-ivory mt-1">القراءة الجهرية</h4><p class="text-xs sm:text-sm text-muted mt-1.5">قراءة جهرية سليمة بالحركات + اختبار نصف سنوي في الإملاء والكتابة.</p></div>
+            <div class="p-5 border-b border-l border-ivory/10"><span class="text-xs font-semibold text-emeraldBright">٠٧ • يونيو</span><h4 class="font-editorial font-bold text-lg text-ivory mt-1">أساسيات الجملة</h4><p class="text-xs sm:text-sm text-muted mt-1.5">الاسم والفعل والحرف لتحسين الكتابة والتعبير.</p></div>
+            <div class="p-5 border-b border-l border-ivory/10 bg-gold/15"><span class="text-xs font-semibold text-goldLight">٠٨ • يوليو وأغسطس</span><h4 class="font-editorial font-bold text-lg text-goldLight mt-1">الكتابة والتلخيص والتعبير</h4><p class="text-xs sm:text-sm text-ivory/90 mt-1.5">كتابة فقرات وتلخيص قصص لتقوية التعبير وفهم النصوص الشرعية والمراجعة الشاملة.</p></div>
+          </div>
+        </div>
+
+        <!-- Tracks 3 & 4 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 pt-8 border-t border-ivory/10 reveal">
+          <div id="track-fiqh" class="glass-card rounded-xl p-6 sm:p-8 space-y-5">
+            <div>
+              <span class="text-xs font-semibold text-goldLight">المسار الثالث (٣ / ٨)</span>
+              <h3 class="font-editorial font-bold text-2xl sm:text-3xl text-ivory mt-1">الفقه والعبادة</h3>
+              <p class="text-sm text-muted mt-1">الطهارة والوضوء والصلاة والصيام بالتطبيق العملي المباشر.</p>
+            </div>
+            <div class="space-y-4 border-r-2 border-emeraldBright pr-4">
+              <div><h4 class="font-editorial font-bold text-lg text-goldLight">الطهارة والوضوء</h4><p class="text-xs sm:text-sm text-muted">تطبيق عملي من كتاب «زاد الشباب» لإتقان الوضوء والطهارة.</p></div>
+              <div><h4 class="font-editorial font-bold text-lg text-goldLight">صفة الصلاة</h4><p class="text-xs sm:text-sm text-muted">تطبيق صفة الصلاة عملياً ومتابعة جدول الصلاة في البيت.</p></div>
+              <div><h4 class="font-editorial font-bold text-lg text-goldLight">أحكام الصيام وفضائله</h4><p class="text-xs sm:text-sm text-muted">دراسة وإتمام كتاب «الأربعون في الصيام» (المختار للأشبال) مع شهادة رمزية.</p></div>
+            </div>
+          </div>
+
+          <div id="track-ethics" class="glass-card rounded-xl p-6 sm:p-8 space-y-5">
+            <div>
+              <span class="text-xs font-semibold text-goldLight">المسار الرابع (٤ / ٨)</span>
+              <h3 class="font-editorial font-bold text-2xl sm:text-3xl text-ivory mt-1">الأخلاق والتزكية</h3>
+              <p class="text-sm text-muted mt-1">تحويل الدروس إلى سلوك يومي ملموس في البيت والمدرسة.</p>
+            </div>
+            <div class="space-y-4 border-r-2 border-gold pr-4">
+              <div><h4 class="font-editorial font-bold text-lg text-goldLight">القيم الأساسية</h4><p class="text-xs sm:text-sm text-muted">بر الوالدين، الصدق، الحياء، الأدب مع الله والناس، العفة، حفظ اللسان، واختيار الصحبة الصالحة.</p></div>
+              <div><h4 class="font-editorial font-bold text-lg text-goldLight">أصول التزكية العملية</h4><p class="text-xs sm:text-sm text-muted">مقدمة مبسطة في أصول التزكية ومنازل عملية تناسب أعمارهم.</p></div>
+              <div><h4 class="font-editorial font-bold text-lg text-goldLight">نموذج «اليوم الرباني»</h4><p class="text-xs sm:text-sm text-muted">توزيع بطاقة «اليوم الرباني» (نسخة مبسطة للأولاد) لترسيخ المتابعة السلوكية اليومية.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tracks 5 & 6 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 pt-8 border-t border-ivory/10 reveal">
+          <div id="track-awareness" class="glass-card rounded-xl p-6 sm:p-8 border-t-4 border-t-emeraldBright">
+            <span class="text-xs font-semibold text-emeraldBright">المسار الخامس (٥ / ٨)</span>
+            <h3 class="font-editorial font-bold text-2xl text-ivory mt-1 mb-3">الوعي والحديث</h3>
+            <p class="text-sm text-muted leading-relaxed mb-4">
+              الوعي والسلوك والقدوة واللين والحديث والخاطرة لبناء تعامل راقٍ داخل البيئة المدرسية والمجتمعية.
+            </p>
+            <ul class="space-y-2 text-sm text-ivory/90">
+              <li class="flex items-start gap-2"><span class="text-goldLight font-bold">•</span><span>مختارات مبسطة في الوعي والسلوك (القدوة واللين في المدرسة).</span></li>
+              <li class="flex items-start gap-2"><span class="text-goldLight font-bold">•</span><span>خاطرة من ست خصال.</span></li>
+            </ul>
+          </div>
+
+          <div id="track-identity" class="glass-card rounded-xl p-6 sm:p-8 border-t-4 border-t-gold">
+            <span class="text-xs font-semibold text-goldLight">المسار السادس (٦ / ٨)</span>
+            <h3 class="font-editorial font-bold text-2xl text-ivory mt-1 mb-3">الهوية والوعي</h3>
+            <p class="text-sm text-muted leading-relaxed mb-4">
+              الاعتزاز بالدين والتوازن مع المجتمع بوعي ولين وحكمة.
+            </p>
+            <ul class="space-y-2 text-sm text-ivory/90">
+              <li class="flex items-start gap-2"><span class="text-goldLight font-bold">•</span><span>مختارات مبسطة من فقه الأقليات (الاعتزاز بالدين والتوازن مع المجتمع).</span></li>
+              <li class="flex items-start gap-2"><span class="text-goldLight font-bold">•</span><span>بناء شخصية معتزة بالدين والهوية ومتوازنة في التعامل مع المجتمع.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Track 7 -->
+        <div id="track-rhetoric" class="pt-8 border-t border-ivory/10 reveal">
+          <div class="max-w-2xl mb-8">
+            <span class="text-xs font-semibold text-goldLight">المسار السابع (٧ / ٨)</span>
+            <h3 class="font-editorial font-bold text-2xl sm:text-3xl text-ivory mt-1">الخطابة والإلقاء والثقة بالنفس</h3>
+            <p class="text-sm text-muted mt-2">تدرج عملي في الثقة بالنفس واللغة العربية الفصحى وإلقاء الكلمات والخطب.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
+            <div class="glass-card rounded-xl p-5 lg:min-h-[155px] flex flex-col justify-between">
+              <span class="text-xs text-emeraldBright font-semibold">المرحلة ١ • يناير</span>
+              <div><h4 class="font-editorial font-bold text-2xl text-ivory">دقيقة واحدة</h4><p class="text-xs text-muted mt-1">كسر الخجل (إلقاء حديث أو قصة بدقيقة واحدة أمام الزملاء).</p></div>
+            </div>
+            <div class="glass-card rounded-xl p-5 lg:min-h-[180px] flex flex-col justify-between">
+              <span class="text-xs text-emeraldBright font-semibold">المرحلة ٢ • مارس</span>
+              <div><h4 class="font-editorial font-bold text-2xl text-ivory">خاطرة دقيقتين</h4><p class="text-xs text-muted mt-1">إلقاء خاطرة رمضانية (دقيقتان) مع ضبط الوقفة ووضوح الصوت.</p></div>
+            </div>
+            <div class="glass-card rounded-xl p-5 lg:min-h-[205px] flex flex-col justify-between border-gold/50">
+              <span class="text-xs text-goldLight font-semibold">المرحلة ٣ • أبريل ومايو</span>
+              <div><h4 class="font-editorial font-bold text-2xl text-goldLight">كلمة ٣ دقائق</h4><p class="text-xs text-muted mt-1">كتابة وإلقاء كلمة قصيرة (3 دقائق) وتدريب عملي على الإلقاء بالفصحى.</p></div>
+            </div>
+            <div class="glass-card rounded-xl p-5 lg:min-h-[230px] flex flex-col justify-between border-goldLight bg-emeraldMid/30">
+              <span class="text-xs text-goldLight font-semibold">المرحلة ٤ • يوليو وأغسطس</span>
+              <div><h4 class="font-editorial font-bold text-2xl text-goldLight">خطبة ٤–٥ دقائق</h4><p class="text-xs text-ivory/90 mt-1">إلقاء خطب جمعة مصغرة بالتناوب داخل الصف ثم التصفيات النهائية للخطباء.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Track 8 -->
+        <div id="track-parents" class="pt-8 border-t border-ivory/10 reveal">
+          <div class="glass-card rounded-2xl p-6 sm:p-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+              <div class="lg:col-span-4 space-y-3">
+                <span class="text-xs font-semibold text-goldLight">المسار الثامن (٨ / ٨)</span>
+                <h3 class="font-editorial font-bold text-2xl sm:text-3xl text-ivory">الشراكة مع الأهالي</h3>
+                <p class="text-sm sm:text-base text-muted leading-relaxed">
+                  تأسيس المتابعة المنزلية وربط ولي الأمر بالمسيرة التربوية والعلمية للطالب طوال العام عبر ميثاق شراكة واضح ومتواصل.
+                </p>
+              </div>
+
+              <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+                <div class="border-t border-gold/25 pt-4"><h4 class="font-editorial font-bold text-lg text-goldLight">ميثاق الالتزام</h4><p class="text-xs sm:text-sm text-muted mt-1">لقاء تعريفي وتوقيع ميثاق الالتزام (10 دقائق مراجعة يومية + توقيع أسبوعي).</p></div>
+                <div class="border-t border-gold/25 pt-4"><h4 class="font-editorial font-bold text-lg text-goldLight">جدول الصلاة والقرآن</h4><p class="text-xs sm:text-sm text-muted mt-1">متابعة جدول الصلاة والصيام والقرآن في البيت وتوقيعه كل جمعة.</p></div>
+                <div class="border-t border-gold/25 pt-4"><h4 class="font-editorial font-bold text-lg text-goldLight">التقييم الشهري</h4><p class="text-xs sm:text-sm text-muted mt-1">تقييم سلوك الابن في البيت (خاصة بر الوالدين) عبر بطاقة تقييم شهرية.</p></div>
+                <div class="border-t border-gold/25 pt-4"><h4 class="font-editorial font-bold text-lg text-emeraldBright">تقارير الأداء</h4><p class="text-xs sm:text-sm text-muted mt-1">تسليم تقرير الأداء الربع سنوي ومناقشة نقاط القوة والضعف مع ولي الأمر.</p></div>
+                <div class="border-t border-gold/25 pt-4"><h4 class="font-editorial font-bold text-lg text-emeraldBright">التحفيز المعنوي</h4><p class="text-xs sm:text-sm text-muted mt-1">تحفيز الابن في البيت بمكافأة معنوية عند اجتياز التقييم النصفي.</p></div>
+                <div class="border-t border-gold/25 pt-4"><h4 class="font-editorial font-bold text-lg text-emeraldBright">المتابعة المستمرة</h4><p class="text-xs sm:text-sm text-muted mt-1">إشراك الأسرة في الاستماع لتدريب الخطبة، وثبات الحضور خلال العطلة الصيفية دون انقطاع.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. EVALUATION -->
+    <section id="evaluation" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-b border-gold/20">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal">
+          <div>
+            <span class="text-xs font-semibold tracking-wider text-goldLight">05 — الاختبارات والتقييم</span>
+            <h2 class="font-editorial font-bold text-3xl sm:text-4xl text-ivory mt-1">مؤشرات الإنجاز المستهدفة</h2>
+          </div>
+          <p class="text-xs sm:text-sm text-goldLight glass-subtle border-gold/40 px-4 py-2 rounded-md font-medium">
+            توضيح: هذه المؤشرات تمثّل الأهداف المخططة لعام 2027، وليست نتائج محققة مسبقاً.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 reveal">
+          <div class="glass-card rounded-xl p-6 flex flex-col justify-between gap-4">
+            <div><h3 class="font-editorial font-bold text-xl text-goldLight">التقدم القرآني</h3><p class="text-xs sm:text-sm text-muted mt-1.5">اختبار تثبيت الجزء الأول (أبريل)، الجزء الثاني (يونيو)، والاختبار النهائي لجزأين إلى 3 أجزاء (أغسطس).</p></div>
+            <span class="text-[11px] font-semibold text-emeraldBright border-t border-ivory/10 pt-3">الحالة: هدف مخطط لعام 2027</span>
+          </div>
+          <div class="glass-card rounded-xl p-6 flex flex-col justify-between gap-4">
+            <div><h3 class="font-editorial font-bold text-xl text-goldLight">التطور اللغوي</h3><p class="text-xs sm:text-sm text-muted mt-1.5">الاختبار النصف سنوي في الإملاء والكتابة (مايو)، والاختبار النهائي في القراءة والإملاء (أغسطس).</p></div>
+            <span class="text-[11px] font-semibold text-emeraldBright border-t border-ivory/10 pt-3">الحالة: هدف مخطط لعام 2027</span>
+          </div>
+          <div class="glass-card rounded-xl p-6 flex flex-col justify-between gap-4">
+            <div><h3 class="font-editorial font-bold text-xl text-goldLight">إتقان العبادات</h3><p class="text-xs sm:text-sm text-muted mt-1.5">التطبيق العملي للوضوء والصلاة، ختام الأربعون في الصيام، والاختبار النهائي في الفقه والأخلاق.</p></div>
+            <span class="text-[11px] font-semibold text-emeraldBright border-t border-ivory/10 pt-3">الحالة: هدف مخطط لعام 2027</span>
+          </div>
+          <div class="glass-card rounded-xl p-6 flex flex-col justify-between gap-4">
+            <div><h3 class="font-editorial font-bold text-xl text-goldLight">السلوك والأخلاق</h3><p class="text-xs sm:text-sm text-muted mt-1.5">بطاقة «اليوم الرباني» وبطاقة التقييم السلوكي الشهرية في البيت.</p></div>
+            <span class="text-[11px] font-semibold text-goldLight border-t border-ivory/10 pt-3">الحالة: هدف مخطط لعام 2027</span>
+          </div>
+          <div class="glass-card rounded-xl p-6 flex flex-col justify-between gap-4">
+            <div><h3 class="font-editorial font-bold text-xl text-goldLight">مهارات الخطابة</h3><p class="text-xs sm:text-sm text-muted mt-1.5">التدرج العملي من دقيقة واحدة إلى خطبة 4–5 دقائق، والتصفيات النهائية للخطباء.</p></div>
+            <span class="text-[11px] font-semibold text-goldLight border-t border-ivory/10 pt-3">الحالة: هدف مخطط لعام 2027</span>
+          </div>
+          <div class="glass-card rounded-xl p-6 flex flex-col justify-between gap-4">
+            <div><h3 class="font-editorial font-bold text-xl text-goldLight">التفاعل الأسري</h3><p class="text-xs sm:text-sm text-muted mt-1.5">ميثاق الالتزام، التوقيع الأسبوعي، تقارير الأداء الربع سنوية، والدعوة الرسمية لحفل الختام.</p></div>
+            <span class="text-[11px] font-semibold text-goldLight border-t border-ivory/10 pt-3">الحالة: هدف مخطط لعام 2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SEVEN TARGET OUTCOMES -->
+    <section id="outcomes" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-b border-gold/20">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-3xl mb-10 reveal">
+          <span class="text-xs font-semibold tracking-wider text-goldLight">06 — الثمار والنتائج المستهدفة</span>
+          <h2 class="font-editorial font-bold text-3xl sm:text-4xl text-ivory mt-1">الثمار السبع المستهدفة في نهاية المشروع</h2>
+          <p class="text-sm sm:text-base text-muted mt-2">الأهداف والنتائج العملية المستهدفة التي يُعمل على تحقيقها بحلول ختام عام 2027:</p>
+        </div>
+
+        <div class="glass-card rounded-xl overflow-hidden reveal">
+          <div class="editorial-row py-5 px-5 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <span class="md:col-span-1 font-editorial font-bold text-goldLight text-base">٠١</span>
+            <h3 class="md:col-span-3 font-editorial font-bold text-lg text-ivory">القرآن الكريم</h3>
+            <p class="md:col-span-8 text-sm sm:text-base text-muted">الوصول إلى حفظ متقن يتراوح بين جزأين وثلاثة أجزاء، بحسب مستوى الطالب وقدرته، مع التلاوة الصحيحة وضبط مخارج الحروف.</p>
+          </div>
+          <div class="editorial-row py-5 px-5 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <span class="md:col-span-1 font-editorial font-bold text-goldLight text-base">٠٢</span>
+            <h3 class="md:col-span-3 font-editorial font-bold text-lg text-ivory">اللغة العربية</h3>
+            <p class="md:col-span-8 text-sm sm:text-base text-muted">الانتقال من التهجئة والحركات والمدود إلى القراءة الجهرية السليمة والكتابة والإملاء الصحيح وفهم النصوص والتعبير عنها.</p>
+          </div>
+          <div class="editorial-row py-5 px-5 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <span class="md:col-span-1 font-editorial font-bold text-goldLight text-base">٠٣</span>
+            <h3 class="md:col-span-3 font-editorial font-bold text-lg text-ivory">الفقه والعبادة</h3>
+            <p class="md:col-span-8 text-sm sm:text-base text-muted">إتقان الوضوء والطهارة وصفة الصلاة عملياً، وفهم أحكام الصيام وفضائله، وإتمام كتابي زاد الشباب والأربعون في الصيام بنجاح.</p>
+          </div>
+          <div class="editorial-row py-5 px-5 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <span class="md:col-span-1 font-editorial font-bold text-goldLight text-base">٠٤</span>
+            <h3 class="md:col-span-3 font-editorial font-bold text-lg text-ivory">الأخلاق والتزكية</h3>
+            <p class="md:col-span-8 text-sm sm:text-base text-muted">تحويل الدروس إلى سلوك ملموس في البيت والمدرسة، مثل بر الوالدين والصدق والحياء وحفظ اللسان واختيار الصحبة الصالحة.</p>
+          </div>
+          <div class="editorial-row py-5 px-5 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <span class="md:col-span-1 font-editorial font-bold text-goldLight text-base">٠٥</span>
+            <h3 class="md:col-span-3 font-editorial font-bold text-lg text-ivory">الخطابة والثقة بالنفس</h3>
+            <p class="md:col-span-8 text-sm sm:text-base text-muted">تأهيل الطلاب للوقوف أمام الجمهور وإلقاء كلمة أو خطبة جمعة مصغرة باللغة العربية الفصحى بثقة واتزان.</p>
+          </div>
+          <div class="editorial-row py-5 px-5 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <span class="md:col-span-1 font-editorial font-bold text-goldLight text-base">٠٦</span>
+            <h3 class="md:col-span-3 font-editorial font-bold text-lg text-ivory">الهوية والوعي</h3>
+            <p class="md:col-span-8 text-sm sm:text-base text-muted">بناء شخصية معتزة بالدين والهوية، ومتوازنة في التعامل مع المجتمع بوعي ولين وحكمة.</p>
+          </div>
+          <div class="editorial-row py-5 px-5 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline">
+            <span class="md:col-span-1 font-editorial font-bold text-emeraldBright text-base">٠٧</span>
+            <h3 class="md:col-span-3 font-editorial font-bold text-lg text-ivory">الشراكة مع الأهالي</h3>
+            <p class="md:col-span-8 text-sm sm:text-base text-muted">تأسيس المتابعة المنزلية وربط ولي الأمر بالمسيرة التربوية والعلمية للطالب طوال العام.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CLOSING CEREMONY (NO "حضور الشيخ") -->
+    <section id="closing" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-b border-gold/20">
+      <div class="max-w-5xl mx-auto text-center glass-card rounded-2xl p-8 sm:p-14 border-gold/40 reveal">
+        <span class="inline-block text-xs font-semibold tracking-wider text-goldLight border border-gold/45 px-4 py-1 rounded-full mb-4">
+          07 — حفل الختام والتكريم • 1 سبتمبر 2027
+        </span>
+        <h2 class="font-editorial font-bold text-3xl sm:text-4xl text-ivory mb-4">ختام المسيرة السنوية وتكريم الطلاب</h2>
+        <p class="text-sm sm:text-base text-ivory/85 max-w-2xl mx-auto mb-8">
+          موعد الحفل المعتمد: <strong class="text-goldLight font-semibold">1 سبتمبر 2027</strong>، لعرض الثمار العملية أمام أولياء الأمور وتكريم جهود الطلاب والأسر.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-right mb-10">
+          <div class="p-5 rounded-xl glass-subtle">
+            <span class="text-xs font-semibold text-goldLight">أولاً</span>
+            <p class="text-sm text-ivory/90 mt-1">حفل الختام والتكريم بحضور أولياء الأمور.</p>
+          </div>
+          <div class="p-5 rounded-xl glass-subtle">
+            <span class="text-xs font-semibold text-emeraldBright">ثانياً</span>
+            <p class="text-sm text-ivory/90 mt-1">تقديم نماذج من الخطباء وحفظة القرآن أمام الحضور.</p>
+          </div>
+          <div class="p-5 rounded-xl glass-subtle">
+            <span class="text-xs font-semibold text-goldLight">ثالثاً</span>
+            <p class="text-sm text-ivory/90 mt-1">تسليم الشهادات وتقارير الإنجاز النهائية لكل طالب.</p>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-gold/20 flex flex-col sm:flex-row items-center justify-center gap-3 text-xs text-muted">
+          <span>المدة المتبقية حتى موعد حفل الختام (1 سبتمبر 2027):</span>
+          <div id="closingCountdown" class="inline-flex items-center gap-3 font-medium text-goldLight tracking-wide">
+            <span id="cdDays">—</span>
+            <span class="text-ivory/25">•</span>
+            <span id="cdHours">—</span>
+            <span class="text-ivory/25">•</span>
+            <span id="cdMins">—</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FINAL IDENTITY, TAGLINE MEANING TABLE & 3D SIGNATURE -->
+    <section id="identity-meaning" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-5xl mx-auto text-center space-y-10 reveal">
+
+        <div class="flex flex-col items-center">
+          <div id="closingLogoMount" class="w-40 h-40 sm:w-48 sm:h-48 mb-4"></div>
+          <span class="text-xs font-semibold tracking-wider text-goldLight">الهوية ومعنى الشعار</span>
+          <h2 class="font-editorial font-bold text-3xl sm:text-4xl text-ivory mt-1">عِلمٌ يَهدي، وخُلُقٌ يَبني، وخَيرٌ يَبقى</h2>
+        </div>
+
+        <!-- Structured 3-Column Table Explaining the Tagline (3 Words Each) -->
+        <div class="glass-card rounded-2xl overflow-hidden border-gold/35">
+          <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x md:divide-x-reverse divide-gold/25">
+            <div class="p-7 sm:p-8 flex flex-col items-center justify-center gap-3">
+              <span class="text-[11px] font-semibold tracking-widest text-emeraldBright">الركن الأول</span>
+              <h3 class="font-editorial font-bold text-2xl sm:text-3xl text-goldLight">عِلمٌ يَهدي</h3>
+              <div class="w-10 h-px bg-gold/50"></div>
+              <p class="font-editorial text-lg sm:text-xl text-ivory/95 tracking-wide">نُورٌ، وَوَعْيٌ، وَبَصِيرَةٌ</p>
+            </div>
+            <div class="p-7 sm:p-8 flex flex-col items-center justify-center gap-3 bg-emeraldMid/15">
+              <span class="text-[11px] font-semibold tracking-widest text-emeraldBright">الركن الثاني</span>
+              <h3 class="font-editorial font-bold text-2xl sm:text-3xl text-goldLight">وخُلُقٌ يَبني</h3>
+              <div class="w-10 h-px bg-gold/50"></div>
+              <p class="font-editorial text-lg sm:text-xl text-ivory/95 tracking-wide">أَدَبٌ، وَصِدْقٌ، وَثَبَاتٌ</p>
+            </div>
+            <div class="p-7 sm:p-8 flex flex-col items-center justify-center gap-3">
+              <span class="text-[11px] font-semibold tracking-widest text-emeraldBright">الركن الثالث</span>
+              <h3 class="font-editorial font-bold text-2xl sm:text-3xl text-goldLight">وخَيرٌ يَبقى</h3>
+              <div class="w-10 h-px bg-gold/50"></div>
+              <p class="font-editorial text-lg sm:text-xl text-ivory/95 tracking-wide">أَثَرٌ، وَعَطَاءٌ، وَاسْتِمْرَارٌ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Signature -->
+        <div class="pt-6">
+          <div class="signature-3d-wrap">
+            <p class="signature-3d text-3xl sm:text-5xl">صُحبَةُ رُسُلِ الخَير</p>
+          </div>
+          <p class="font-brand font-bold text-xs sm:text-sm tracking-[0.28em] text-goldLight/85 mt-3" dir="ltr">SOHBA • 2027</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-gold/20 py-8 px-4 sm:px-6 lg:px-8 bg-emeraldDeep/85 relative z-10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-right">
+      <div class="flex items-center gap-3">
+        <div id="footerLogoMount" class="w-9 h-9"></div>
+        <div>
+          <p class="font-editorial font-bold text-lg text-ivory">صُحبَةُ رُسُلِ الخَير</p>
+          <p class="text-xs text-muted">عِلمٌ يَهدي، وخُلُقٌ يَبني، وخَيرٌ يَبقى</p>
+        </div>
+      </div>
+      <div class="text-xs text-muted">المنصة الرقمية للمشروع التربوي والتعليمي السنوي — <span class="text-goldLight font-semibold">2027</span></div>
+    </div>
+  </footer>
+
+  <button
+    id="backToTopBtn"
+    type="button"
+    aria-label="العودة إلى الأعلى"
+    class="fixed bottom-5 left-5 z-40 w-11 h-11 rounded-full bg-emeraldDeep border border-gold/55 text-goldLight hover:bg-gold hover:text-emeraldDeep shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 cursor-pointer"
+  >
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+    </svg>
+  </button>
+
+  <!-- EXECUTIVE PRESENTATION MODE -->
+  <div id="executiveOverlay" role="dialog" aria-modal="true" aria-label="وضع العرض التنفيذي">
+    <div class="flex items-center justify-between px-4 sm:px-8 py-4 border-b border-gold/20 shrink-0">
+      <div class="flex items-center gap-3">
+        <div id="execNavLogo" class="w-8 h-8"></div>
+        <span class="font-editorial font-bold text-lg text-ivory">صُحبَةُ رُسُلِ الخَير</span>
+        <span class="hidden sm:inline text-xs px-2.5 py-0.5 rounded border border-gold/35 text-goldLight">العرض التنفيذي 2027</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="execCounter" class="text-xs sm:text-sm font-semibold text-goldLight">1 / 6</span>
+        <button id="closeExecBtn" type="button" class="px-3.5 py-1.5 rounded-md text-xs sm:text-sm font-semibold border border-ivory/20 text-ivory hover:border-goldLight cursor-pointer">إغلاق ✕</button>
+      </div>
+    </div>
+    <div class="w-full h-0.5 bg-emeraldRoyal shrink-0">
+      <div id="execProgress" class="h-full bg-goldLight transition-all duration-300" style="width: 16.6%;"></div>
+    </div>
+
+    <div id="execViewport" class="flex-1 overflow-y-auto px-4 sm:px-10 py-8 flex items-center justify-center">
+      <div class="w-full max-w-5xl my-auto">
+
+        <div class="exec-slide active flex-col items-center text-center gap-5">
+          <div id="execBigLogo" class="w-40 h-40"></div>
+          <h2 class="font-editorial font-bold text-4xl sm:text-6xl text-ivory">صُحبَةُ رُسُلِ الخَير</h2>
+          <p class="font-editorial text-2xl sm:text-3xl text-goldLight">عِلمٌ يَهدي، وخُلُقٌ يَبني، وخَيرٌ يَبقى</p>
+          <p class="text-sm sm:text-base text-muted">الخطة التربوية والتعليمية السنوية 2027 • حفل الختام المعتمد: 1 سبتمبر 2027</p>
+        </div>
+
+        <div class="exec-slide flex-col gap-5">
+          <h2 class="font-editorial font-bold text-3xl text-goldLight text-center">المسارات التعليمية الثمانية</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-sm">
+            <div class="glass-card rounded-xl p-4"><strong class="text-ivory block mb-1">١. القرآن الكريم</strong><span class="text-xs text-muted">الحفظ والمراجعة والتلاوة الصحيحة وضبط مخارج الحروف.</span></div>
+            <div class="glass-card rounded-xl p-4"><strong class="text-ivory block mb-1">٢. اللغة العربية</strong><span class="text-xs text-muted">القراءة والإملاء والكتابة والتعبير وفهم النصوص.</span></div>
+            <div class="glass-card rounded-xl p-4"><strong class="text-ivory block mb-1">٣. الفقه والعبادة</strong><span class="text-xs text-muted">الطهارة والوضوء والصلاة والصيام.</span></div>
+            <div class="glass-card rounded-xl p-4"><strong class="text-ivory block mb-1">٤. الأخلاق والتزكية</strong><span class="text-xs text-muted">بر الوالدين والصدق والحياء والأدب وحفظ اللسان والصحبة الصالحة.</span></div>
+            <div class="glass-card rounded-xl p-4"><strong class="text-goldLight block mb-1">٥. الوعي والحديث</strong><span class="text-xs text-muted">الوعي والسلوك والقدوة واللين والحديث والخاطرة.</span></div>
+            <div class="glass-card rounded-xl p-4"><strong class="text-goldLight block mb-1">٦. الهوية والوعي</strong><span class="text-xs text-muted">الاعتزاز بالدين والتوازن مع المجتمع.</span></div>
+            <div class="glass-card rounded-xl p-4"><strong class="text-goldLight block mb-1">٧. الخطابة والإلقاء</strong><span class="text-xs text-muted">الثقة بالنفس والفصحى وإلقاء الكلمات والخطب.</span></div>
+            <div class="glass-card rounded-xl p-4 border-gold/45"><strong class="text-goldLight block mb-1">٨. الشراكة مع الأهالي</strong><span class="text-xs text-muted">المتابعة المنزلية والتقييم والتواصل التربوي.</span></div>
+          </div>
+        </div>
+
+        <div class="exec-slide flex-col gap-4">
+          <h2 class="font-editorial font-bold text-3xl text-goldLight text-center">الخطة الشهرية (يناير — مايو 2027)</h2>
+          <div class="space-y-2.5 text-xs sm:text-sm">
+            <div class="glass-card rounded-lg p-3.5"><strong class="text-goldLight">يناير (التأسيس والانضباط):</strong> الحركات والمدود • الطهارة والوضوء (زاد الشباب) وورد الحفظ • كسر الخجل (دقيقة) • ميثاق الالتزام.</div>
+            <div class="glass-card rounded-lg p-3.5"><strong class="text-goldLight">فبراير (التهيئة ودخول رمضان):</strong> التنوين والسكون والشدة • صفة الصلاة والأربعون في الصيام • تكثيف القرآن وبطاقة «اليوم الرباني» • متابعة الجدول المنزلي.</div>
+            <div class="glass-card rounded-lg p-3.5"><strong class="text-goldLight">مارس (رمضان وبداية الأخلاق):</strong> اللام الشمسية والقمرية والتاء • ختام الأربعون وبر الوالدين • خاطرة رمضانية (دقيقتان) • بطاقة تقييم سلوك شهرية.</div>
+            <div class="glass-card rounded-lg p-3.5"><strong class="text-goldLight">أبريل (الصحبة والأدب):</strong> الهمزات والترقيم • الصحبة والعفة وحفظ اللسان وأصول التزكية • تثبيت الجزء الأول وكلمة (3 دقائق) • التقرير الربع سنوي.</div>
+            <div class="glass-card rounded-lg p-3.5 border-gold/40"><strong class="text-goldLight">مايو (طلاقة القراءة والتزكية):</strong> القراءة الجهرية والاختبار النصفي • الصدق والحياء والأدب • المراجعة التراكمية والإلقاء بالفصحى • تحفيز معنوي بالبيت.</div>
+          </div>
+        </div>
+
+        <div class="exec-slide flex-col gap-4">
+          <h2 class="font-editorial font-bold text-3xl text-goldLight text-center">الخطة الشهرية (يونيو — سبتمبر 2027)</h2>
+          <div class="space-y-3 text-xs sm:text-sm">
+            <div class="glass-card rounded-lg p-4"><strong class="text-goldLight">يونيو (الشاب المسلم الواثق):</strong> أساسيات الجملة • مختارات في الوعي والسلوك (القدوة واللين) وخاطرة ست خصال • تثبيت الجزء الثاني • تدريب الخطبة بالبيت.</div>
+            <div class="glass-card rounded-lg p-4"><strong class="text-goldLight">يوليو (الهوية وإعداد الخطباء):</strong> كتابة فقرات وتلخيص قصص • مختارات فقه الأقليات • خطب جمعة مصغرة (4–5 دقائق) • ثبات الحضور الصيفي.</div>
+            <div class="glass-card rounded-lg p-4"><strong class="text-goldLight">أغسطس (المراجعة والاختبارات):</strong> مراجعة شاملة واختبار نهائي للقراءة والإملاء والقرآن (جزءان إلى 3 أجزاء) • اختبار الفقه والأخلاق وتصفيات الخطباء • النتائج والدعوة للختام.</div>
+            <div class="glass-card rounded-lg p-4 border-gold/45"><strong class="text-goldLight">سبتمبر (الختام – 1 سبتمبر 2027):</strong> حفل الختام بحضور أولياء الأمور • تقديم نماذج الخطباء وحفظة القرآن • تسليم الشهادات وتقارير الإنجاز.</div>
+          </div>
+        </div>
+
+        <div class="exec-slide flex-col gap-4">
+          <h2 class="font-editorial font-bold text-3xl text-goldLight text-center">الثمار المستهدفة (١–٤)</h2>
+          <div class="space-y-3 text-sm">
+            <div class="glass-card rounded-lg p-4"><strong class="text-goldLight">١. القرآن الكريم:</strong> حفظ متقن يتراوح بين جزأين وثلاثة أجزاء، بحسب مستوى الطالب وقدرته، مع التلاوة الصحيحة وضبط مخارج الحروف.</div>
+            <div class="glass-card rounded-lg p-4"><strong class="text-goldLight">٢. اللغة العربية:</strong> الانتقال من التهجئة والحركات والمدود إلى القراءة الجهرية السليمة والكتابة والإملاء الصحيح وفهم النصوص والتعبير عنها.</div>
+            <div class="glass-card rounded-lg p-4"><strong class="text-goldLight">٣. الفقه والعبادة:</strong> إتقان الوضوء والطهارة وصفة الصلاة عملياً، وفهم أحكام الصيام وفضائله، وإتمام كتابي زاد الشباب والأربعون في الصيام بنجاح.</div>
+            <div class="glass-card rounded-lg p-4"><strong class="text-goldLight">٤. الأخلاق والتزكية:</strong> تحويل الدروس إلى سلوك ملموس في البيت والمدرسة (بر الوالدين، الصدق، الحياء، حفظ اللسان، الصحبة الصالحة).</div>
+          </div>
+        </div>
+
+        <div class="exec-slide flex-col gap-4">
+          <h2 class="font-editorial font-bold text-3xl text-goldLight text-center">الثمار المستهدفة (٥–٧) وحفل الختام</h2>
+          <div class="space-y-3 text-sm">
+            <div class="glass-card rounded-lg p-4"><strong class="text-goldLight">٥. الخطابة والثقة بالنفس:</strong> تأهيل الطلاب للوقوف أمام الجمهور وإلقاء كلمة أو خطبة جمعة مصغرة باللغة العربية الفصحى بثقة واتزان.</div>
+            <div class="glass-card rounded-lg p-4"><strong class="text-goldLight">٦. الهوية والوعي:</strong> بناء شخصية معتزة بالدين والهوية، ومتوازنة في التعامل مع المجتمع بوعي ولين وحكمة.</div>
+            <div class="glass-card rounded-lg p-4"><strong class="text-goldLight">٧. الشراكة مع الأهالي:</strong> تأسيس المتابعة المنزلية وربط ولي الأمر بالمسيرة التربوية والعلمية للطالب طوال العام.</div>
+          </div>
+          <p class="text-center font-editorial font-bold text-2xl text-goldLight pt-3">«عِلمٌ يَهدي، وخُلُقٌ يَبني، وخَيرٌ يَبقى»</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="flex items-center justify-between px-4 sm:px-8 py-4 border-t border-gold/20 shrink-0">
+      <button id="execPrevBtn" type="button" class="px-5 py-2 rounded-md text-sm font-semibold border border-ivory/20 text-ivory disabled:opacity-35 cursor-pointer">→ السابق</button>
+      <span class="hidden sm:inline text-xs text-muted">استخدم الأسهم أو السحب باللمس للتنقل</span>
+      <button id="execNextBtn" type="button" class="px-5 py-2 rounded-md text-sm font-semibold bg-goldLight hover:bg-gold text-emeraldDeep disabled:opacity-35 cursor-pointer">التالي ←</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. Official "صحبة" (Sohba) Vector Logo (With & Without Wordmark) */
+      function buildSohbaLogoSVG(includeWord = true) {
+        const wordMarkup = includeWord
+          ? `<text x="256" y="420" text-anchor="middle" fill="#16A394" font-family="Cairo, 'IBM Plex Sans Arabic', sans-serif" font-weight="800" font-size="112">صحبة</text>`
+          : '';
+        const iconShift = includeWord ? 'translate(0, -24)' : 'translate(0, 42) scale(1.12) translate(-28, -28)';
+
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%" role="img" aria-label="شعار صحبة">
+  <defs>
+    <linearGradient id="sohbaTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22C3B2"/>
+      <stop offset="100%" stop-color="#0D8578"/>
+    </linearGradient>
+    <linearGradient id="sohbaGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD15C"/>
+      <stop offset="100%" stop-color="#D99B1E"/>
+    </linearGradient>
+  </defs>
+  <g transform="${iconShift}">
+    <!-- Upper-Left Interlocking Curve -->
+    <path d="M 272 150 L 222 150 C 166 150, 166 238, 222 238 L 266 238"
+          fill="none" stroke="url(#sohbaTeal)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lower-Right Interlocking Curve -->
+    <path d="M 240 288 L 290 288 C 346 288, 346 200, 290 200 L 246 200"
+          fill="none" stroke="url(#sohbaTeal)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Two Companion Gold Dots -->
+    <circle cx="136" cy="194" r="24" fill="url(#sohbaGold)"/>
+    <circle cx="376" cy="244" r="24" fill="url(#sohbaGold)"/>
+  </g>
+  ${wordMarkup}
+</svg>`;
+      }
+
+      const fullSohbaLogo = buildSohbaLogoSVG(true);
+      const iconOnlySohba = buildSohbaLogoSVG(false);
+
+      ['heroLogoMount', 'closingLogoMount', 'execBigLogo'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = fullSohbaLogo;
+      });
+      ['navLogoMount', 'footerLogoMount', 'execNavLogo', 'bg3dLogoMount'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = iconOnlySohba;
+      });
+
+      /* 2. Complete 9-Month Plan Data */
+      const monthsData = [
+        {
+          id: 'jan', name: 'يناير 2027', title: 'التأسيس والانضباط',
+          items: [
+            { tracks: ['arabic'], label: 'عربي', text: 'تثبيت الحركات والمدود (أ، و، ي) بإملاء كلمات وجمل قصيرة.' },
+            { tracks: ['fiqh', 'quran'], label: 'فقه وقرآن', text: 'الطهارة والوضوء (زاد الشباب) عملياً + تحديد ورد الحفظ الأسبوعي.' },
+            { tracks: ['rhetoric'], label: 'خطابة', text: 'كسر الخجل (إلقاء حديث أو قصة بدقيقة واحدة أمام الزملاء).' },
+            { tracks: ['parents'], label: 'الأهالي', text: 'لقاء تعريفي وتوقيع ميثاق الالتزام (10 دقائق مراجعة يومية + توقيع أسبوعي).' }
+          ]
+        },
+        {
+          id: 'feb', name: 'فبراير 2027', title: 'التهيئة ودخول رمضان',
+          items: [
+            { tracks: ['arabic'], label: 'عربي', text: 'إملاء وكتابة الكلمات ذات التنوين والسكون والشدة.' },
+            { tracks: ['fiqh'], label: 'فقه ورمضان', text: 'تطبيق صفة الصلاة عملياً + بدء الأربعون في الصيام (المختار للأشبال).' },
+            { tracks: ['quran', 'ethics'], label: 'قرآن وتزكية', text: 'تكثيف ورد القرآن + توزيع بطاقة «اليوم الرباني» (نسخة مبسطة للأولاد).' },
+            { tracks: ['parents'], label: 'الأهالي', text: 'متابعة جدول الصلاة والصيام والقرآن في البيت وتوقيعه كل جمعة.' }
+          ]
+        },
+        {
+          id: 'mar', name: 'مارس 2027', title: 'رمضان وبداية الأخلاق',
+          items: [
+            { tracks: ['arabic'], label: 'عربي', text: 'التفريق إملائياً بين اللام الشمسية والقمرية، والتاء المربوطة والمفتوحة.' },
+            { tracks: ['fiqh', 'ethics'], label: 'رمضان وأخلاق', text: 'ختام الأربعون في الصيام (شهادة رمزية) + بدء أخلاق زاد الشباب (بر الوالدين).' },
+            { tracks: ['rhetoric'], label: 'خطابة', text: 'إلقاء خاطرة رمضانية (دقيقتان) مع ضبط الوقفة ووضوح الصوت.' },
+            { tracks: ['parents'], label: 'الأهالي', text: 'تقييم سلوك الابن في البيت (خاصة بر الوالدين) عبر بطاقة تقييم شهرية.' }
+          ]
+        },
+        {
+          id: 'apr', name: 'أبريل 2027', title: 'الصحبة والأدب',
+          items: [
+            { tracks: ['arabic'], label: 'عربي', text: 'إملاء فقرات قصيرة مع الهمزات الأساسية وعلامات الترقيم.' },
+            { tracks: ['ethics'], label: 'أخلاق وتزكية', text: 'الصحبة الصالحة والعفة وحفظ اللسان (زاد الشباب) + مقدمة مبسطة في أصول التزكية.' },
+            { tracks: ['quran', 'rhetoric'], label: 'قرآن وخطابة', text: 'اختبار تثبيت الجزء الأول + كتابة وإلقاء كلمة قصيرة (3 دقائق).' },
+            { tracks: ['parents'], label: 'الأهالي', text: 'تسليم تقرير الأداء الربع سنوي ومناقشة نقاط القوة والضعف مع ولي الأمر.' }
+          ]
+        },
+        {
+          id: 'may', name: 'مايو 2027', title: 'طلاقة القراءة والتزكية',
+          items: [
+            { tracks: ['arabic'], label: 'عربي', text: 'قراءة جهرية سليمة بالحركات + اختبار نصف سنوي في الإملاء والكتابة.' },
+            { tracks: ['ethics'], label: 'تزكية', text: 'منازل عملية تناسب أعمارهم (الصدق، الحياء، الأدب مع الله والناس).' },
+            { tracks: ['quran', 'rhetoric'], label: 'قرآن وخطابة', text: 'استكمال الحفظ والمراجعة التراكمية + تدريب عملي على الإلقاء بالفصحى.' },
+            { tracks: ['parents'], label: 'الأهالي', text: 'تحفيز الابن في البيت بمكافأة معنوية عند اجتياز التقييم النصفي.' }
+          ]
+        },
+        {
+          id: 'jun', name: 'يونيو 2027', title: 'الشاب المسلم الواثق',
+          items: [
+            { tracks: ['arabic'], label: 'عربي', text: 'أساسيات الجملة (الاسم والفعل والحرف) لتحسين الكتابة والتعبير.' },
+            { tracks: ['awareness'], label: 'وعي وحديث', text: 'مختارات مبسطة في الوعي والسلوك (القدوة واللين في المدرسة) + خاطرة من ست خصال.' },
+            { tracks: ['quran'], label: 'قرآن', text: 'اختبار تثبيت الجزء الثاني مع تصحيح التلاوة.' },
+            { tracks: ['parents'], label: 'الأهالي', text: 'إشراك الأسرة في الاستماع لتدريب الابن على خطبته القصيرة في البيت.' }
+          ]
+        },
+        {
+          id: 'jul', name: 'يوليو 2027', title: 'الهوية وإعداد الخطباء',
+          items: [
+            { tracks: ['arabic'], label: 'عربي', text: 'كتابة فقرات وتلخيص قصص لتقوية التعبير وفهم النصوص الشرعية.' },
+            { tracks: ['identity'], label: 'وعي وهوية', text: 'مختارات مبسطة من فقه الأقليات (الاعتزاز بالدين والتوازن مع المجتمع).' },
+            { tracks: ['rhetoric'], label: 'خطابة', text: 'إلقاء خطب جمعة مصغرة (4–5 دقائق) بالتناوب داخل الصف.' },
+            { tracks: ['parents'], label: 'الأهالي', text: 'التشديد على ثبات الحضور خلال العطلة الصيفية دون انقطاع.' }
+          ]
+        },
+        {
+          id: 'aug', name: 'أغسطس 2027', title: 'المراجعة والاختبارات',
+          items: [
+            { tracks: ['arabic', 'quran'], label: 'عربي وقرآن', text: 'مراجعة شاملة + الاختبار النهائي في القراءة والإملاء وحفظ القرآن (جزءان إلى 3 أجزاء).' },
+            { tracks: ['fiqh', 'ethics', 'rhetoric'], label: 'فقه وخطابة', text: 'الاختبار النهائي في الفقه والأخلاق + التصفيات النهائية للخطباء.' },
+            { tracks: ['parents'], label: 'الأهالي', text: 'إرسال النتائج النهائية للطلاب والدعوة الرسمية لحفل الختام.' }
+          ]
+        },
+        {
+          id: 'sep', name: 'سبتمبر 2027', title: 'الختام',
+          items: [
+            { tracks: ['parents'], label: 'حفل الختام', text: 'حفل الختام والتكريم بحضور أولياء الأمور.' },
+            { tracks: ['quran', 'rhetoric'], label: 'العرض الختامي', text: 'تقديم نماذج من الخطباء وحفظة القرآن أمام الحضور.' },
+            { tracks: ['parents'], label: 'التكريم', text: 'تسليم الشهادات وتقارير الإنجاز النهائية لكل طالب.' },
+            { tracks: ['parents'], label: 'الموعد المعتمد', text: 'موعد الحفل المعتمد: 1 سبتمبر 2027.' }
+          ]
+        }
+      ];
+
+      let activeTrack = 'all';
+      let selectedMonthId = 'jan';
+
+      const monthRail = document.getElementById('monthRail');
+      const monthDetailPanel = document.getElementById('monthDetailPanel');
+      const monthsEditorialList = document.getElementById('monthsEditorialList');
+      const filterCountLabel = document.getElementById('filterCountLabel');
+
+      function matchesTrack(item, track) {
+        return track === 'all' || item.tracks.includes(track);
+      }
+
+      function renderPlan() {
+        monthRail.innerHTML = monthsData.map((m, idx) => {
+          const isSelected = m.id === selectedMonthId;
+          const hasMatch = activeTrack !== 'all' && m.items.some(it => matchesTrack(it, activeTrack));
+          return `<button type="button" data-mid="${m.id}" class="month-btn ${isSelected ? 'active' : ''} ${hasMatch && !isSelected ? 'has-match' : ''} shrink-0 lg:w-full text-right px-4 py-3 rounded-lg cursor-pointer flex items-center justify-between gap-3">
+            <div>
+              <span class="text-[11px] opacity-65 ml-1.5">0${idx + 1}</span>
+              <span class="font-semibold text-sm">${m.name}</span>
+            </div>
+            <span class="hidden lg:inline text-xs opacity-80 truncate max-w-[130px]">${m.title}</span>
+          </button>`;
+        }).join('');
+
+        monthRail.querySelectorAll('button').forEach(btn => {
+          btn.addEventListener('click', () => {
+            selectedMonthId = btn.dataset.mid;
+            renderPlan();
+          });
+        });
+
+        const activeMonth = monthsData.find(m => m.id === selectedMonthId) || monthsData[0];
+        monthDetailPanel.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-5 mb-6 border-b border-gold/20">
+            <div>
+              <span class="text-xs font-semibold text-goldLight">${activeMonth.name}</span>
+              <h3 class="font-editorial font-bold text-2xl sm:text-3xl text-ivory mt-0.5">${activeMonth.title}</h3>
+            </div>
+            <span class="text-xs font-medium px-3 py-1 rounded-full bg-emeraldMid/35 text-goldLight border border-gold/30">ملف الشهر الكامل</span>
+          </div>
+          <div class="space-y-3.5">
+            ${activeMonth.items.map(it => {
+              const highlighted = activeTrack !== 'all' && matchesTrack(it, activeTrack);
+              return `<div class="p-4 rounded-lg border ${highlighted ? 'bg-gold/15 border-goldLight' : 'glass-subtle'}">
+                <span class="inline-block text-xs font-bold text-goldLight mb-1">${it.label}</span>
+                <p class="text-sm sm:text-base text-ivory/90 leading-relaxed">${it.text}</p>
+              </div>`;
+            }).join('')}
+          </div>`;
+
+        let visibleMonths = 0;
+        monthsEditorialList.innerHTML = monthsData.map(m => {
+          const filtered = m.items.filter(it => matchesTrack(it, activeTrack));
+          if (filtered.length === 0) return '';
+          visibleMonths++;
+          return `<div data-row-mid="${m.id}" class="editorial-row py-5 px-5 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-4 cursor-pointer">
+            <div class="lg:col-span-3">
+              <span class="text-xs font-semibold text-goldLight block">${m.name}</span>
+              <h4 class="font-editorial font-bold text-lg text-ivory mt-0.5">${m.title}</h4>
+            </div>
+            <ul class="lg:col-span-9 space-y-2">
+              ${filtered.map(it => `<li class="text-xs sm:text-sm text-muted leading-relaxed"><strong class="text-goldLight font-semibold">${it.label}:</strong> ${it.text}</li>`).join('')}
+            </ul>
+          </div>`;
+        }).join('');
+
+        filterCountLabel.textContent = `يعرض ${visibleMonths} من أصل 9 أشهر`;
+
+        monthsEditorialList.querySelectorAll('[data-row-mid]').forEach(row => {
+          row.addEventListener('click', () => {
+            selectedMonthId = row.dataset.rowMid;
+            renderPlan();
+            monthDetailPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+        });
+      }
+
+      document.querySelectorAll('#trackFilters .filter-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#trackFilters .filter-pill').forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          activeTrack = btn.dataset.track;
+
+          if (activeTrack !== 'all') {
+            const currentObj = monthsData.find(m => m.id === selectedMonthId);
+            const currentMatches = currentObj && currentObj.items.some(it => matchesTrack(it, activeTrack));
+            if (!currentMatches) {
+              const firstMatch = monthsData.find(m => m.items.some(it => matchesTrack(it, activeTrack)));
+              if (firstMatch) selectedMonthId = firstMatch.id;
+            }
+          }
+          renderPlan();
+        });
+      });
+      renderPlan();
+
+      /* 3. Quran Interactive Stages */
+      const qData = [
+        { pct: 20, text: 'يناير 2027: تحديد ورد الحفظ الأسبوعي وتأسيس التلاوة الصحيحة وضبط مخارج الحروف.' },
+        { pct: 40, text: 'فبراير ومارس 2027: تكثيف ورد القرآن الكريم ومتابعة جدول القرآن في البيت وتوقيعه كل جمعة.' },
+        { pct: 60, text: 'أبريل 2027: اختبار تثبيت الجزء الأول مع متابعة المراجعة التراكمية.' },
+        { pct: 80, text: 'مايو ويونيو 2027: استكمال الحفظ والمراجعة التراكمية + اختبار تثبيت الجزء الثاني مع تصحيح التلاوة.' },
+        { pct: 100, text: 'أغسطس وسبتمبر 2027: المراجعة الشاملة والاختبار النهائي في حفظ القرآن (جزءان إلى 3 أجزاء)، وتقديم نماذج من حفظة القرآن في حفل الختام (1 سبتمبر 2027).' }
+      ];
+      const qLine = document.getElementById('quranProgressLine');
+      const qDesc = document.getElementById('quranStageDesc');
+      const qBtns = document.querySelectorAll('#quranStages .filter-pill');
+
+      function setQStage(idx) {
+        qBtns.forEach((b, i) => b.classList.toggle('active', i === idx));
+        qLine.style.width = `${qData[idx].pct}%`;
+        qDesc.textContent = qData[idx].text;
+      }
+      qBtns.forEach(btn => btn.addEventListener('click', () => setQStage(Number(btn.dataset.q))));
+      setQStage(0);
+
+      /* 4. Subtle Live Countdown */
+      function updateCountdown() {
+        const target = new Date('2027-09-01T09:00:00').getTime();
+        const now = Date.now();
+        const diff = target - now;
+        const daysEl = document.getElementById('cdDays');
+        const hoursEl = document.getElementById('cdHours');
+        const minsEl = document.getElementById('cdMins');
+        if (!daysEl) return;
+        if (diff <= 0) {
+          daysEl.textContent = 'حان موعد حفل الختام';
+          hoursEl.textContent = '';
+          minsEl.textContent = '';
+          return;
+        }
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        daysEl.textContent = `${days} ${days <= 10 && days >= 3 ? 'أيام' : 'يوم'}`;
+        hoursEl.textContent = `${hours} ${hours <= 10 && hours >= 3 ? 'ساعات' : 'ساعة'}`;
+        minsEl.textContent = `${mins} ${mins <= 10 && mins >= 3 ? 'دقائق' : 'دقيقة'}`;
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 60000);
+
+      /* 5. Mobile Drawer, Reading Progress & Back-to-Top */
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileDrawer.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+      document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => {
+        mobileDrawer.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }));
+
+      const readingProgress = document.getElementById('readingProgress');
+      const backToTopBtn = document.getElementById('backToTopBtn');
+
+      window.addEventListener('scroll', () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        readingProgress.style.width = docHeight > 0 ? `${(scrollTop / docHeight) * 100}%` : '0%';
+        if (scrollTop > 400) {
+          backToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+          backToTopBtn.classList.add('opacity-100');
+        } else {
+          backToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+          backToTopBtn.classList.remove('opacity-100');
+        }
+      }, { passive: true });
+
+      backToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+      /* 6. Executive Presentation Mode */
+      const execOverlay = document.getElementById('executiveOverlay');
+      const execSlides = Array.from(document.querySelectorAll('.exec-slide'));
+      const execCounter = document.getElementById('execCounter');
+      const execProgress = document.getElementById('execProgress');
+      const execPrevBtn = document.getElementById('execPrevBtn');
+      const execNextBtn = document.getElementById('execNextBtn');
+      const execViewport = document.getElementById('execViewport');
+      let slideIdx = 0;
+
+      function updateExec() {
+        execSlides.forEach((s, i) => s.classList.toggle('active', i === slideIdx));
+        execCounter.textContent = `${slideIdx + 1} / ${execSlides.length}`;
+        execProgress.style.width = `${((slideIdx + 1) / execSlides.length) * 100}%`;
+        execPrevBtn.disabled = slideIdx === 0;
+        execNextBtn.disabled = slideIdx === execSlides.length - 1;
+        execViewport.scrollTop = 0;
+      }
+
+      function closeExec() {
+        execOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      document.getElementById('openExecBtn').addEventListener('click', () => {
+        slideIdx = 0;
+        updateExec();
+        execOverlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+      document.getElementById('closeExecBtn').addEventListener('click', closeExec);
+      execPrevBtn.addEventListener('click', () => { if (slideIdx > 0) { slideIdx--; updateExec(); } });
+      execNextBtn.addEventListener('click', () => { if (slideIdx < execSlides.length - 1) { slideIdx++; updateExec(); } });
+
+      document.addEventListener('keydown', (e) => {
+        if (!execOverlay.classList.contains('active')) return;
+        if (e.key === 'Escape') closeExec();
+        if (e.key === 'ArrowLeft' && slideIdx < execSlides.length - 1) { slideIdx++; updateExec(); }
+        if (e.key === 'ArrowRight' && slideIdx > 0) { slideIdx--; updateExec(); }
+      });
+
+      let touchX = 0;
+      execViewport.addEventListener('touchstart', e => { touchX = e.changedTouches[0].screenX; }, { passive: true });
+      execViewport.addEventListener('touchend', e => {
+        const diff = e.changedTouches[0].screenX - touchX;
+        if (Math.abs(diff) > 50) {
+          if (diff > 0 && slideIdx < execSlides.length - 1) { slideIdx++; updateExec(); }
+          else if (diff < 0 && slideIdx > 0) { slideIdx--; updateExec(); }
+        }
+      }, { passive: true });
+
+      /* 7. Safe Scroll Reveal */
+      if ('IntersectionObserver' in window) {
+        document.documentElement.classList.add('reveal-ready');
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.05 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        setTimeout(() => {
+          document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+        }, 1800);
+      }
+    })();
+  </script>
+</body>
+</html>
